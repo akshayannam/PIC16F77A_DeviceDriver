@@ -1,0 +1,4 @@
+build/default/debug/Timer0.p1:  \
+Timer0.c  \
+Timer0.h  \
+Platform_Types.h 
