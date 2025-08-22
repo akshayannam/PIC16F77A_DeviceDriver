@@ -68,13 +68,13 @@ void Timer0_DelayMs(uint32 DelayMs){
  * Parameter                : None 
  * Return Value             : void
  ******************************************************************************/
-//void __interrupt() TMR0IntIsr(){
-//    if(TMR0IF == 1)
-//    {
-//        /*Clear the Interrupt Flag*/
-//        TMR0IF = 0;
-//        TMR0 = Tmr0_Value;
-//        TimerCount++;
-//    }
-//}
+void __interrupt() TMR0IntIsr(){
+    if(TMR0IF == 1)
+    {
+        /*Clear the Interrupt Flag*/
+        TMR0IF = 0;
+        TMR0 = Tmr0_Value;
+        TimerCount++;
+    }
+}
 /*========================= END OF FILE Timer0.c =============================*/
